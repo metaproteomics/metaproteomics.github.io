@@ -116,7 +116,7 @@
         },
         {
           "name": "Jabre Lab",
-          "website": "www.jabrelab.com",
+          "website": "https://www.jabrelab.com/",
           "institute": "Mount Allison University",
           "city": "New Brunswick",
           "groupLeader": "Dr. Loay Jabre",
@@ -298,7 +298,7 @@
         },
         {
           "name": "BAM eScience Group",
-          "website": "http://www.esciencelab.de/",
+          "website": "https://bamescience.github.io/",
           "institute": "Federal Institute for Materials Research and Testing (BAM",
           "city": "",
           "groupLeader": "Dr. Thilo Muth",
@@ -644,7 +644,7 @@
       "labs": [
         {
           "name": "Protein Chemistry Facility",
-          "website": "http://cristianvamunteanu.tk/",
+          "website": "https://www.biochim.ro/facility-1/",
           "institute": "PCF",
           "city": "",
           "groupLeader": "Dr. Christian Munteanu",
@@ -731,7 +731,7 @@
         },
         {
           "name": "Microbial Evogenomics Lab, Department of Plant and Microbial Biology",
-          "website": "https://www.botinst.uzh.ch/en/research/limnology/andrei/research.html",
+          "website": "https://www.botinst.uzh.ch/en/research/andrei.html",
           "institute": "University of Zurich",
           "city": "Zurich",
           "groupLeader": "Dr. Adrian-Stefan Andrei",
@@ -781,7 +781,7 @@
         },
         {
           "name": "Molecular Ecotoxicology and Environmental Proteomics",
-          "website": "https://www.stir.ac.uk/people/257410#research",
+          "website": "https://www.sabinematallanasurget.com/",
           "institute": "University of Stirling",
           "city": "Stirling",
           "groupLeader": "Dr. Sabine Matallana Surget",
@@ -842,7 +842,7 @@
         },
         {
           "name": "Bioanalysis and Omics Center, Analytical Resources Core,",
-          "website": "https://www.research.colostate.edu/bio/",
+          "website": "https://www.research.colostate.edu/arc/",
           "institute": "Colorado State University, Fort Collins",
           "city": "CO",
           "groupLeader": "Dr. Corey Broeckling",
@@ -874,7 +874,7 @@
         },
         {
           "name": "Biomolecular Pathways Integrated Research Core",
-          "website": "https://metaproteomics.org/groups/emsl.pnnl.gov",
+          "website": "",
           "institute": "Pacific Northwest National Laboratory",
           "city": "Richland",
           "groupLeader": "Dr. Mary Lipton",
@@ -978,7 +978,7 @@
         },
         {
           "name": "Saito Lab",
-          "website": "https://metaproteomics.org/groups/Www.WHOI.edu/saitolab",
+          "website": "https://www2.whoi.edu/site/saito-lab/",
           "institute": "Woods Hole Oceanographic Institution",
           "city": "Massachusetts",
           "groupLeader": "Prof. Mak Saito",
