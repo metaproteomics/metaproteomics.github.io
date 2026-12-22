@@ -561,7 +561,7 @@
       ]
     },
     {
-      "country": "Luxemburg",
+      "country": "Luxembourg",
       "labs": [
         {
           "name": "Biotechnologies and Environmental Analytics Platform",
@@ -569,7 +569,7 @@
           "institute": "Belvaux",
           "city": "",
           "groupLeader": "Dr. Jenny Renaut",
-          "country": "Luxemburg"
+          "country": "Luxembourg"
         },
         {
           "name": "Genome Analysis",
@@ -577,7 +577,7 @@
           "institute": "Luxembourg Centre for Systems Biomedicine",
           "city": "Esch-sur-Alzette",
           "groupLeader": "Dr. Patrick May",
-          "country": "Luxemburg"
+          "country": "Luxembourg"
         },
         {
           "name": "Systems Ecology",
@@ -585,7 +585,7 @@
           "institute": "University of Luxembourg",
           "city": "Luxembourg",
           "groupLeader": "Prof. Paul Wilmes",
-          "country": "Luxemburg"
+          "country": "Luxembourg"
         }
       ]
     },
