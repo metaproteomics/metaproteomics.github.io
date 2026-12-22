@@ -5,7 +5,7 @@ date: June 21–24, 2026
 sortDate: "2026-06-21"
 photo: /images/dessau.jpg
 caption: "Photo credit: M_H.DE"
-description: "The upcoming seventh symposium in Dessau-Roßlau, Germany offers four days of talks and networking across topics including emerging methods, microbiomes in health and disease, environmental microbiomes, and integrative multi-omics."
+description: "The seventh symposium in Dessau-Roßlau, Germany offered four days of talks and networking across topics including emerging methods, microbiomes in health and disease, environmental microbiomes, and integrative multi-omics."
 website: "https://www.hs-anhalt.de/landingsites/symposium-prof-benndorf/subpage-1/subpage-2.html"
 ---
 
