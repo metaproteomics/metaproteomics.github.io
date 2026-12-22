@@ -20,5 +20,3 @@ To facilitate your participation, we have prepared two datasets: a ground-truth 
 We value your contributions and understand the importance of maintaining confidentiality. Rest assured that all submissions will be treated with the utmost confidentiality and kept anonymous throughout the study.
 
 If you have any questions or require further information about CAMPI3, please visit [https://z.umn.edu/campi3faqs](https://z.umn.edu/campi3faqs). Moreover, the project coordinators (pjagtap@umn.edu, peterssl@ornl.gov, and benoit.kunath@uni.lu) are ready to assist you at every step of the process. Don't hesitate to reach out to them.
-
-Ready to submit your results? Please contact our Anonymizer at [ningzhibin@gmail.com](mailto:ningzhibin@gmail.com).
