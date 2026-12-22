@@ -1,55 +1,47 @@
 ---
 title: CAMPI 2
-subTitle: Sample handling
+subTitle: multi-laboratory assessment of sample processing methods to stabilize fecal microbiome for functional analysis
 summary: A comparative assessment of proteome sample stability after sample collection, focusing on the impact of sample treatment and storage conditions (temperature, humidity, pH) on the resulting proteome profile. Participants applied their preferred stabilization methods under a real-world stress-test including uncontrolled-temperature shipment, with the goal of establishing a standard procedure for sample handling in metaproteomics.
-status: In revision
-biorxiv: https://www.biorxiv.org/content/10.1101/2025.01.31.635836v2.abstract
-organizers:
-  - Dirk Benndorf
-  - Nico Jehmlich
-  - Jean Armengaud
-  - Robert Heyer
-  - Felipe Bastida
-  - Bob Hettich
-  - Sergio Uzzau (quarterback)
-callStatus: closed
+status: "Published"
+doi: "https://doi.org/10.1186/s40168-025-02248-x"
+publication: "Microbiome"
+authors:
+ - Alessandro Tanca
+ - Kay Schallert
+ - Lucia Grenga
+ - Samantha L. Peters
+ - Marcello Abbondio
+ - Laura De Diego
+ - Maria Antonietta Deledda
+ - Sven-Bastiaan Haange
+ - Guylaine Miotello
+ - Johan S. Sáenz
+ - Maximilian Wolf
+ - Felipe Bastida
+ - Simon Devos
+ - Guillermina Hernandez-Raquet
+ - Jana Seifert
+ - Paul Wilmes
+ - Tim Van Den Bossche
+ - Benoit J. Kunath
+ - Robert Heyer
+ - Nico Jehmlich
+ - Dirk Benndorf
+ - Robert L. Hettich
+ - Jean Armengaud & Sergio Uzzau
+citation: "Tanca, A., Schallert, K., Grenga, L. et al. Critical Assessment of MetaProteome Investigation 2 (CAMPI-2): multi-laboratory assessment of sample processing methods to stabilize fecal microbiome for functional analysis. Microbiome 13, 245 (2025). https://doi.org/10.1186/s40168-025-02248-x"
+citationUrl: "https://doi.org/10.1186/s40168-025-02248-x"
+openAccess: true
 ---
 
-### Short description
-One of the main challenges in metaproteomics studies is sample handling. Directly after sample collection, biological samples are shipped or stored at different temperatures, treated with preservation solutions or a direct protein extraction is performed. All these treatments lead finally to a different proteome profile which definitely influences the biological interpretation of your study.
+### Description
 
-The scope of CAMPI 2 is a comparative assessment of proteome sample stability  after sample collection. Here, the most relevant issue is the sample treatment and the time spanning from sample collection to protein extraction (i.e., when microbiota composition and functions are challenged by short or long exposures to variations of temperature, humidity, pH, O2, etc.).
+**Background:**
+Fecal samples are widely used as a proxy for studying gut microbiome composition in both human and animal research. Fecal metaproteomics provides valuable insights by tracking changes in the relative abundance of microbial taxa and their protein functions. To ensure reliable results, it is crucial to minimize alterations in the metaproteome occurring from sample collection to protein extraction. Therefore, employing effective stabilization methods is essential to preserve the integrity of the fecal metaproteome from sample collection to laboratory analysis, particularly over long distances or when rapid freezing options are not readily available. In line with these needs, the second edition of the Critical Assessment of MetaProteome Investigation (CAMPI-2) was specifically focused on testing sample stabilization protocols to be applied before metaproteomic analysis.
 
-Volunteers will participate in applying their methods to stabilize the samples to be subjected to a real world “stress-test”, that will include the shipment with no control over temperature conditions.
+**Results:**
+This collaborative multicenter study assessed the ability of five different stabilization methods, based on two commercial devices and three specific reagents (acetone, lithium dodecyl sulfate, and an RNAlater-like buffer), respectively, to stabilize the fecal metaproteome during room-temperature storage (14 days) and shipment to mass spectrometry facilities. The five methods were tested simultaneously by eight different laboratories across Europe, using aliquots from the same fecal sample. After protein extraction and digestion, duplicate aliquots of the resulting peptides were analyzed independently by two mass spectrometry facilities at distinct international locations. Analysis of the mass spectrometric data using two different search engines revealed that the fecal metaproteome profile differed considerably depending on the stabilization method used in terms of richness, alpha and beta diversity, reproducibility, and quantitative distribution of main taxa and functions. Although each method showed unique strengths and weaknesses, a commercial swab-based device stood out for its remarkable reproducibility and ranked highest for most of the metrics measured.
 
-The expected CAMPI 2 result is to provide a standard procedure for sample handling.
+**Conclusions:**
+CAMPI-2 allowed a robust evaluation of five different methods for preserving fecal metaproteome samples. The present investigation provides useful data for the design of metaproteomics and multi-omics studies where fecal sampling cannot be immediately followed by long-term storage at − 80 °C. Further optimization of the tested protocols is necessary to improve stabilization efficiency and control bias in the taxonomic and functional profile of the gut microbiome.
 
-### Participant activities
-Participants (pLabs) will be asked to suggest and apply a method for sample preservation. The method should be applied to either soil or fecal samples (or both) and must be provided by January 12, 2023.
-
-Afterwards, 10 pLabs for soil and 10 for fecal samples, respectively, will be selected according to the criteria listed below. In addition to their provided method, pLabs will receive material and methods for 2 additional methods that will be common between all pLabs.
-
-pLabs will receive frozen samples in dry-ice (feces and/or soil) to be treated according to the 3 different methods in duplicate. Each pLabs will then send treated (stabilized) samples to 2 designed MS lab (one set of 3 samples each).
-
-#### Costs
-
-pLabs will receive any special reagent required for the 2 - additional - common methods
-MS analyses will be provided by the organizers as a collaborative service. CAMPI 2 does not focus on comparative analysis of MS performances on a standard sample. A further CAMPI dedicated to these issues will be organized in the next future.
-
-Metagenomic analysis of the soil and fecal bulk samples will be provided by the organizers to generate DBs. pLabs are required to cover the costs for the fecal and/or the soils samples pick up and delivery from/to their lab.
-
-The MS labs will extract the peptides with a standardized protocol and acquire MS/MS data to obtain comparable datasets. The MS data will be analyzed all together by one bioinformatic group. All resulting data will be shared with all participants and discussed together. CAMPI 2 results will be composed in at least one collaborative scientific manuscript involving all participants.
-Online meetings will be scheduled before the shipment of samples to pLabs and at defined time points according to program progression.
-
-_This call will close on January 12, 2023  at 5pm CET_
-
-Application must be sent by email CAMPI2MPI@gmail.com using the CAMPI 2 [application form](/assets/CAMPI2_application_form.docx).
-
-Further details and any sort of questions can be addresses to: Sergio Uzzau - uzzau@uniss.it.
-
-### Selection of pLabs
-Based on sample amounts constraints and on the focus of this study, the collaborative tasks will be developed with the participation of no more than 10 laboratories for soil and no more than 10 for fecal samples. Therefore, maybe not every application can be considered. CAMPI 2 participants will be selected according to the following main criteria :
-
-- Geographic area (aiming to have involved labs in the highest possible number of different geographic areas; this will enable to test long distance and diverse logistics in sample shipment from pLabs to MS “central” laboratories).
-- Research experiences as declared in application forms
-- Variety of suggested sample stabilization methods
